@@ -24,6 +24,8 @@ I am still working on the schematic portion and have not yet started with the PC
 <h1>Case Layout Updated (2D View)</h1>
 <img width="1487" height="716" alt="image" src="https://github.com/user-attachments/assets/39c40c93-4953-4c47-b3fc-943a0326f5da" />
 
+<h1>PCB Assembly (So far)</h1>
+<img width="1527" height="877" alt="image" src="https://github.com/user-attachments/assets/a8d40b2d-8289-4580-9cc0-763ad5c7867b" />
 
 
 
